@@ -1,0 +1,5 @@
+{
+  "name": "Gemini SmartCalc",
+  "description": "A polished, responsive calculator featuring standard arithmetic operations, history tracking, and an integrated Gemini AI math assistant for complex natural language problems.",
+  "requestFramePermissions": []
+}
